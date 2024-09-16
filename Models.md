@@ -44,3 +44,4 @@ Use the following code to retrieve the text from the response:
 Response.Result.Alternatives[0].Message.Text
 ```
 Yandex GPT ensures that if the execution of the `SendRequest()` function completes without an error, the response will contain some text.
+You can also use the `GetLastText()` function of the model instance. It will return a string of text or an error if the `SendRequest()` function execution failed or the function was not executed.
