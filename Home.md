@@ -88,7 +88,7 @@ func main() {
 
 ## Versions
 
-### v0.1.0
+### v1.0.0 (same is v0.1.0)
 
 Version 0.1.0 gives users the ability to use two models:
 - one message and one reply mode
