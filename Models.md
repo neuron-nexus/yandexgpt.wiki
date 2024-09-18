@@ -6,7 +6,6 @@ Neorun Nexus Yandex GPT uses the following structures to generate requests and r
 type Message struct {
 	Role   string `json:"role"`
 	Text   string `json:"text"`
-	Tokens int64  `json:"-"`
 }
 
 type Request struct {
