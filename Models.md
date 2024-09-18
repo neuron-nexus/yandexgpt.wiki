@@ -21,6 +21,12 @@ type Request struct {
 ```
 ## Response
 ``` go
+type Message struct {
+	Role   string `json:"role"`
+	Text   string `json:"text"`
+	Tokens int64  `json:"-"`
+}
+
 type Alternative struct {
 	Message Message `json:"message"`
 	Status  string  `json:"status"`
