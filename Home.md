@@ -94,7 +94,7 @@ Version 0.1.0 gives users the ability to use two models:
 - one message and one reply mode
 - dialog mode
 
-### v2.0.
+### v2.0.0
 
 Version 2.0.0 reworked the structure of files inside the package, fixed some bugs and changed the structure of instance customization.
 
