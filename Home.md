@@ -93,3 +93,15 @@ func main() {
 Version 0.1.0 gives users the ability to use two models:
 - one message and one reply mode
 - dialog mode
+
+### v2.0.
+
+Version 2.0.0 reworked the structure of files inside the package, fixed some bugs and changed the structure of instance customization.
+
+Also:
+- Default temperature is set to 0.3
+- Default maximum response length is set to 2000 tokens
+- Model selection moved to instance initialization
+- Removed “dialog mode”. Now the library does NOT automatically save the response from Yandex GPT to the message structure. This must be done independently
+
+Translated with DeepL.com (free version)
