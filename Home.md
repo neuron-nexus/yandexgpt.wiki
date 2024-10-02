@@ -141,5 +141,3 @@ Also:
 - Default maximum response length is set to 2000 tokens
 - Model selection moved to instance initialization
 - Removed “dialog mode”. Now the library does NOT automatically save the response from Yandex GPT to the message structure. This must be done independently
-
-Translated with DeepL.com (free version)
